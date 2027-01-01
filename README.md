@@ -11,7 +11,7 @@ Get the latest version under [Releases](../../releases).
 | Your computer | File |
 |---|---|
 | Windows (Intel/AMD or ARM) | `.zip`, unpack it and run `FabFix.exe` |
-| macOS (Apple Silicon or Intel) | `.dmg`, drag FabFix to Applications |
+| MacOS (Apple Silicon or Intel) | `.dmg`, drag FabFix to Applications |
 | Debian or Ubuntu (amd64 or arm64) | `.deb`, install with `sudo apt install ./fabfix_….deb` |
 
 ### First start
