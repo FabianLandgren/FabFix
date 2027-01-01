@@ -42,4 +42,4 @@ You may not sell, modify or redistribute the app itself. To share FabFix, send a
 
 FabFix is provided as is, without warranty of any kind. Use it at your own risk and keep copies of important files.
 
-© 2027 FabFix. All rights reserved.
+© 2027 Fabian Landgren. All rights reserved.
