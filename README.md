@@ -1,6 +1,6 @@
 # FabFix
 
-A free, lightweight 3D modelling app for preparing 3D prints. For Windows, macOS and Linux.
+A free, lightweight 3D modelling app for preparing 3D prints. For Windows, MacOS and Linux.
 
 <img width="1769" height="1148" alt="Screenshot 2027-01-01 at 13 55 00" src="https://github.com/user-attachments/assets/a64eb9f3-d9ae-4351-aef1-78ca5a344df8" />
 
@@ -19,7 +19,7 @@ Get the latest version under [Releases](../../releases).
 The app may not be signed yet, so your computer can warn you:
 
 - **Windows:** in the SmartScreen box, choose **More info**, then **Run anyway**.
-- **macOS:** try to open the app once, then go to **System Settings → Privacy & Security** and choose **Open Anyway**.
+- **MacOS:** try to open the app once, then go to **System Settings → Privacy & Security** and choose **Open Anyway**.
 
 ## What you can do
 
