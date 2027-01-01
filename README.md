@@ -1,3 +1,4 @@
+<img width="1769" height="1148" alt="Screenshot 2027-01-01 at 13 55 00" src="https://github.com/user-attachments/assets/a64eb9f3-d9ae-4351-aef1-78ca5a344df8" />
 FabFix
 
 A free, lightweight 3D modelling app for preparing 3D prints. For Windows, macOS and Linux.
